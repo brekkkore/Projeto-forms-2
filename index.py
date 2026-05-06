@@ -51,7 +51,7 @@ Label(aba1, text="Email").pack(pady=5)
 entry_email = Entry(aba1, width=40)
 entry_email.pack()
 
-Label(aba1, text="Cidade").pack(pady=5)
+Label(aba1, text="Cidade").pack(pady=6)
 entry_cidade = Entry(aba1, width=40)
 entry_cidade.pack()
 
